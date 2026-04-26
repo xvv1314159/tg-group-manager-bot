@@ -1,0 +1,22 @@
+{
+  "name": "tg-group-manager-bot",
+  "version": "1.0.0",
+  "description": "Telegram 群管理机器人，支持警告、禁言、封禁、置顶和防链接",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "telegram",
+    "telegraf",
+    "bot",
+    "group",
+    "moderation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "telegraf": "^4.16.3"
+  }
+}
